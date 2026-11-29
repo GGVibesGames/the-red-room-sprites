@@ -29,9 +29,10 @@ All sheets use 64 x 64 px frames, rows facing up, left, down, right. The walk sh
 | `sprites/old_woman_rocking.png` | 40 x 52 px: the old woman (from the shawl sheet) sitting in a side-view rocking chair. |
 | `sprites/old_woman_rocking_look.png` | The same, her head turned to the viewer. |
 | `portraits/*.png` | 48 x 48 px: the faces shown in the dialogue box, each cut from that character's walk sheet (standing, facing down) and doubled; `granny` is the old woman, `thief` the protagonist darkened. `<name>_<expression>.png` (happy, sad, angry, shock, shame) are cut the same way from `faces/`. |
-| `sprites/lpc_<name>_walk.png` | Prologue characters (full game, in development): colonel, mrs_vernon, guest_young, guest_stout, guest_lady_a, guest_lady_b, butler, innkeeper, bar_man, coachman, wife (the innkeeper's wife), child (the protagonist as a boy), mother, and the inn's regulars patron_farmer, patron_old, patron_drover, patron_woman. Walk (4 rows). |
+| `sprites/lpc_<name>_walk.png` | Prologue characters (full game, in development): colonel, mrs_vernon, guest_young, guest_stout, guest_lady_a, guest_lady_b, butler, innkeeper, bar_man, coachman, wife (the innkeeper's wife), child (the protagonist as a boy), mother, and the inn's people patron_farmer, patron_old, patron_drover, patron_woman, patron_shepherd, patron_farmhand, patron_carter, patron_wife, barmaid (the serving girl), potboy. Walk (4 rows). |
 | `faces/<name>_<expression>.png` | The standing frame facing down with an LPC expression (happy, sad, angry, shock, shame) instead of the neutral face. |
 | `sprites/lpc_<name>_sit.png` | The same characters sitting on a chair (1 x 4: up, left, down, right). Coats and blouses swapped for a same-colour Cardigan or plain shirt, which have sitting frames. |
+| `emote/<sheet>_<expression>.png` | Each walk, idle and sitting sheet with a face on it: happy, sad, angry, shock, shame, and look_l / look_r (a glance to one side). Same size and frames as the sheet it comes from; idle and sitting: columns 2-3 repeat 0-1 (no blink while the face shows something). |
 | `props/lpc-tavern/` | Unchanged copies of the [LPC] Tavern sheets (CC-BY-SA 3.0) used for the prologue's inn. |
 
 The candle itself and the rocking chair's colours come from CC0 packs by Riclmbr (https://riclmbr.itch.io).
