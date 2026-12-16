@@ -59,6 +59,8 @@ Each part may be used under any one of the licences listed for it. Because some 
 
 Sheets `lpc_<name>_walk.png` and, where made, `lpc_<name>_sit.png`, built by `tools/make_prologue_chars.py` in the game repo. In the sitting sheets, coats and blouses (which have no sitting frames) are replaced by a Cardigan or a plain Longsleeve 2 shirt of the same colour.
 
+The one-moment sheets (`lpc_<name>_<action>.png`, `lpc_child_push*`, `lpc_maid_bess_tray_walk*`) are made from the same character's sheets and use the same parts listed here; the tray, the bed and the match were drawn for the game.
+
 - **Colonel Vernon** (`lpc_colonel_*.png`): Body Color (light), Revised Shoes (black), Formal Pants (black), Collared/Formal Longsleeve (white), Frock coat (black), Cravat (white), Human Male Elderly (light), Neutral (light), Elderly nose (light), Balding (white), Walrus Mustache (white).
 - **Mrs Vernon** (`lpc_mrs_vernon_*.png`): Body Color (light), Revised Shoes (black), Plain skirt (maroon), Longsleeve blouse (maroon), Human Female Elderly (light), Neutral (light), Elderly nose (light), Bangs bun (gray).
 - **Young guest** (`lpc_guest_young_*.png`): Body Color (light), Revised Shoes (black), Formal Pants (charcoal), Collared/Formal Longsleeve (white), Vest (maroon), Collared coat (navy), Necktie (maroon), Human Male (light), Neutral (light), Plain (blonde).
@@ -70,8 +72,8 @@ Sheets `lpc_<name>_walk.png` and, where made, `lpc_<name>_sit.png`, built by `to
 - **Man at the bar** (`lpc_bar_man_*.png`): Body Color (light), Revised Shoes (black), Pants (slate), Longsleeve (gray), Trench coat (dark gray), Human Male Gaunt (light), Neutral (light), Plain (black), 5 O'clock Shadow (black), Formal Bowler Hat (charcoal).
 - **Coachman** (`lpc_coachman_*.png`): Body Color (light), Revised Shoes (black), Pants (black), Longsleeve (gray), Iverness cloak (black), Human Male (light), Neutral (light), Plain (gray), Trimmed Beard (gray), Formal Tophat (black).
 - **The innkeeper's wife** (`lpc_wife_*.png`): Body Color (light), Revised Shoes (brown), Plain skirt (brown), Longsleeve blouse (white), Apron (white), Human Female (light), Neutral (light), Bangs bun (light brown).
-- **The protagonist as a child** (`lpc_child_*.png`): Body Color (child, light), Child pants (light blue), Child shirt (light blue), Human Child (light), Side Parted w/Bangs (dark brown).
-- **His mother** (`lpc_mother_*.png`): Body Color (light), Revised Shoes (white), Plain skirt (white), Longsleeve blouse (white), Human Female (light), Neutral (light), Long (chestnut).
+- **The protagonist as a child** (`lpc_child_*.png`, `child_bed_boy.png`): Body Color (child, light), Child pants (light blue), Child shirt (light blue), Human Child (light), Side Parted w/Bangs (dark brown).
+- **His mother** (`lpc_mother_*.png`, `mother_sit.png`): Body Color (light), Revised Shoes (white), Plain skirt (white), Longsleeve blouse (white), Human Female (light), Neutral (light), Long (chestnut).
 - **Farmer at the inn** (`lpc_patron_farmer_*.png`): Body Color (light), Revised Shoes (brown), Pants (brown), Longsleeve (white), Vest (brown), Human Male Plump (light), Neutral (light), Plain (ginger), Trimmed Beard (ginger).
 - **Old man at the inn** (`lpc_patron_old_*.png`): Body Color (light), Revised Shoes (black), Pants (charcoal), Longsleeve (gray), Vest (forest), Human Male Elderly (light), Neutral (light), Elderly nose (light), Balding (white), Winter Beard (white).
 - **Drover at the inn** (`lpc_patron_drover_*.png`): Body Color (light), Revised Shoes (black), Pants (navy), Longsleeve (blue), Collared coat (brown), Human Male Gaunt (light), Neutral (light), Plain (dark brown), 5 O'clock Shadow (dark brown), Formal Bowler Hat (brown).
@@ -155,5 +157,5 @@ Sheets `lpc_<name>_walk.png` and, where made, `lpc_<name>_sit.png`, built by `to
 
 "[LPC] Tavern" by bluecarrot16, Lanea Zimmerman (Sharm), William.Thompsonj, Jetrel, DCSS Contributors, Reemax, Hyptosis,
 Daniel Eddeland (Daneeklu), BenCreating, Evert, tapatilorenzo. Licence: CC-BY-SA 3.0. https://opengameart.org/content/lpc-tavern
-Unchanged copies of the sheets the game uses for the prologue's inn (the game recolours them on screen with its palette).
+Unchanged copies of the sheets. The game uses a few pieces cut from them, unchanged, on the Vernons' dinner table in the prologue (glasses, bottles, bread, cheese, roast); the plates come from "[LPC] Meals" by bluecarrot16, Daniel Eddeland (daneeklu), Joshua Taylor, Richard Kettering (Jetrel), CC-BY-SA 3.0, https://opengameart.org/content/lpc-meals.
 Per-source credits: `props/lpc-tavern/CREDITS-tavern.txt`.
