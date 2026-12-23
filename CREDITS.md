@@ -9,7 +9,7 @@ Each part may be used under any one of the licences listed for it. Because some 
 
 ## Which parts are in which sheet
 
-- **Protagonist** (`lpc_protagonist_walk.png`, `lpc_protagonist_candle.png`, `lpc_protagonist_candle_front.png`):
+- **Protagonist** (`lpc_protagonist_walk.png`, `lpc_protagonist_candle.png`, `lpc_protagonist_candle_front.png`, `protagonist_fall.png`):
   Body (male), Head: Human Male, Face: Neutral with eyes (male), Hair: Parted, Shirt: Collared/Formal Longsleeve,
   Jacket: Frock coat (charcoal), Legs: Formal Pants, Feet: Revised Shoes.
   Sitting (`lpc_protagonist_sit.png`): the same, but Shirt: Longsleeve 2 Buttoned and, as the coat, Cardigan (recoloured charcoal).
@@ -18,7 +18,7 @@ Each part may be used under any one of the licences listed for it. Because some 
   Body (male), Head: Human Male Elderly, Face: Neutral with eyes (elderly), Nose: Elderly, Hair: Plain,
   Shirt: Collared/Formal Longsleeve, Jacket: Frock coat (walnut), Legs: Formal Pants, Feet: Revised Shoes, Cane.
   His green eyeshade is not an LPC part; it was drawn for the game.
-- **Old woman** (`lpc_old_woman_walk.png`, `lpc_old_woman_shawl.png`, `old_woman_rocking.png`, `old_woman_rocking_look.png`):
+- **Old woman** (`lpc_old_woman_walk.png`, `lpc_old_woman_shawl.png`, `old_woman_rocking.png`, `old_woman_rocking_look.png`, `granny_bed.png`, `granny_bed_asleep.png`):
   Body (female), Head: Human Female Elderly, Face: Neutral with eyes (elderly), Nose: Elderly, Hair: Long,
   Shirt: Longsleeve (female), Dress: Bodice (maroon), Legs: Plain skirt (thin), Hat: Kerchief (white; recoloured into a shawl).
 

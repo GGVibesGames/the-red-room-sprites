@@ -35,6 +35,8 @@ All sheets use 64 x 64 px frames, rows facing up, left, down, right. The walk sh
 | `sprites/lpc_child_glass.png`, `sprites/lpc_child_glass_idle.png` | The boy carrying a glass of water in one hand: walk and idle sheets, same rows as his walk and idle sheets. The `_e` sheets show the glass empty; the `_front` sheets are the fingers drawn over the glass. The glass was drawn for the game. |
 | `sprites/lpc_child_glass_two*.png` | The same, holding the glass with both hands (walk, idle, empty and fingers sheets as above). |
 | `sprites/lpc_maid_bess_tray_walk.png`, `sprites/lpc_maid_bess_tray_walk_idle.png` | Bess carrying a tray: walk and idle sheets, same rows and columns as her walk and idle sheets. The tray was drawn for the game. |
+| `sprites/protagonist_fall.png` | 9 frames of 64 x 64 px, facing the viewer: the protagonist ducks, throws his arms over his head, falls and lies on the ground. Based on his standing frame. |
+| `sprites/granny_bed.png`, `sprites/granny_bed_asleep.png` | 62 x 92 px: the old woman in her bed, awake and asleep. The bed was drawn for the game. |
 | `sprites/child_bed_boy.png` | 6 frames of 44 x 68 px: the boy in bed, the blanket drawn up a little more each frame until it covers his head. The bed was drawn for the game. |
 | `sprites/mother_sit.png` | 31 frames of 64 x 64 px: the mother coming to the boy's bed, sitting on its edge and stroking him; the edge of the bed is part of each frame. |
 | `faces/<name>_<expression>.png` | The standing frame facing down with an LPC expression (happy, sad, angry, shock, shame) instead of the neutral face. |
